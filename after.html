@@ -1,0 +1,2789 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Placeholder Title</title>
+<link rel="stylesheet" href="css/font.css">  <style>
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    width: 100%;
+    height: 100%;
+  }
+  
+  body { 
+    width: 100%;
+    height: 100%;
+    margin: 0;
+  }
+      
+  .rectangle-1 {
+    width: 1920px;
+    height: 568px;
+    position: absolute;
+    left: 0px;
+    top: 2900px;
+  
+    background-color: rgba(222, 238, 254, 1);
+  }
+  
+  .rectangle-2 {
+    width: 1920px;
+    height: 1280px;
+    position: absolute;
+    left: 0px;
+    top: 56px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/b8b64d0c32064dfdcaf6768180e8f3ecc1cccf28.png);
+  }
+  
+  .rectangle-3 {
+    width: 1060px;
+    height: 600px;
+    position: absolute;
+    left: 860px;
+    top: 56px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/bfe7a511e89403c265090ff6da65f2deb55c1489.png);
+  }
+  
+  .rectangle-4 {
+    width: 1960px;
+    height: 56px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+    background-color: rgba(255, 255, 255, 1);
+  }
+  
+  .text-1 {
+    font-size: 16px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    width: 128px;
+    height: 42px;
+    position: absolute;
+    left: 53px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .rectangle-5 {
+    width: 46px;
+    height: 49px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/4e81b5bd6706e21a1873e2479e51b3099e866f44.png);
+  }
+  
+  .group-1 {
+    width: 181px;
+    height: 49px;
+    position: absolute;
+    left: 147px;
+    top: 415px;
+  
+  }
+  
+  .vector-1 {
+    width: 62.647552490234375px;
+    height: 61.21377944946289px;
+    background-image: url(./image/Vector_8_230.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 1.160888671875px;
+  
+  }
+  
+  .vector-2 {
+    width: 62.367637634277344px;
+    height: 63.65171432495117px;
+    background-image: url(./image/Vector_8_231.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 67.43896484375px;
+    top: 0px;
+  
+  }
+  
+  .vector-3 {
+    width: 60.68827438354492px;
+    height: 62.29176330566406px;
+    background-image: url(./image/Vector_8_232.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 135.8818359375px;
+    top: 1.2935791015625px;
+  
+  }
+  
+  .vector-4 {
+    width: 60.35898208618164px;
+    height: 62.9053955078125px;
+    background-image: url(./image/Vector_8_233.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 201.77294921875px;
+    top: 1.0946044921875px;
+  
+  }
+  
+  .vector-5 {
+    width: 63.66835403442383px;
+    height: 61.82742691040039px;
+    background-image: url(./image/Vector_8_234.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 268.66845703125px;
+    top: 1.2935791015625px;
+  
+  }
+  
+  .vector-6 {
+    width: 56.58864212036133px;
+    height: 58.2783317565918px;
+    background-image: url(./image/Vector_8_235.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 341.705078125px;
+    top: 3.134521484375px;
+  
+  }
+  
+  .vector-7 {
+    width: 62.367652893066406px;
+    height: 63.65171432495117px;
+    background-image: url(./image/Vector_8_236.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 404.63232421875px;
+    top: 0px;
+  
+  }
+  
+  .group-2 {
+    width: 466.9999694824219px;
+    height: 64px;
+    position: absolute;
+    left: 33px;
+    top: 0px;
+  
+  }
+  
+  .vector-8 {
+    width: 66.515625px;
+    height: 67.60546875px;
+    background-image: url(./image/Vector_8_239.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0.3515625px;
+  
+  }
+  
+  .vector-9 {
+    width: 68.8359375px;
+    height: 68.115234375px;
+    background-image: url(./image/Vector_8_240.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 71.279296875px;
+    top: 0.3515625px;
+  
+  }
+  
+  .vector-10 {
+    width: 64.01953125px;
+    height: 63.87890625px;
+    background-image: url(./image/Vector_8_241.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 146.00390625px;
+    top: 4.236328125px;
+  
+  }
+  
+  .vector-11 {
+    width: 66.744140625px;
+    height: 66.462890625px;
+    background-image: url(./image/Vector_8_242.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 216.650390625px;
+    top: 2.00390625px;
+  
+  }
+  
+  .vector-12 {
+    width: 66.251953125px;
+    height: 67.25390625px;
+    background-image: url(./image/Vector_8_243.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 287.630859375px;
+    top: 0.3515625px;
+  
+  }
+  
+  .vector-13 {
+    width: 22.88671875px;
+    height: 22.18359375px;
+    background-image: url(./image/Vector_8_244.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 363.09375px;
+    top: 46.65234375px;
+  
+  }
+  
+  .vector-14 {
+    width: 67.81640625px;
+    height: 68.396484375px;
+    background-image: url(./image/Vector_8_245.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 431.349609375px;
+    top: 0.2109375px;
+  
+  }
+  
+  .vector-15 {
+    width: 68.818359375px;
+    height: 68.16796875px;
+    background-image: url(./image/Vector_8_246.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 503.068359375px;
+    top: 0.580078125px;
+  
+  }
+  
+  .vector-16 {
+    width: 63.720703125px;
+    height: 67.833984375px;
+    background-image: url(./image/Vector_8_247.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 578.00390625px;
+    top: 1.001953125px;
+  
+  }
+  
+  .vector-17 {
+    width: 66.3046875px;
+    height: 67.67578125px;
+    background-image: url(./image/Vector_8_248.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 648.580078125px;
+    top: 0px;
+  
+  }
+  
+  .vector-18 {
+    width: 66.1640625px;
+    height: 66.3046875px;
+    background-image: url(./image/Vector_8_249.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 720.650390625px;
+    top: 1.58203125px;
+  
+  }
+  
+  .vector-19 {
+    width: 66.744140625px;
+    height: 66.251953125px;
+    background-image: url(./image/Vector_8_250.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 792.3515625px;
+    top: 1.072265625px;
+  
+  }
+  
+  .group-3 {
+    width: 859.095703125px;
+    height: 68.8359375px;
+    position: absolute;
+    left: 239px;
+    top: 12px;
+  
+  }
+  
+  .vector-20 {
+    width: 228.769775390625px;
+    height: 96px;
+    background-image: url(./image/Vector_8_252.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .vector-21 {
+    width: 170.60272216796875px;
+    height: 64px;
+    background-image: url(./image/Vector_8_254.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-4 {
+    width: 170.60272216796875px;
+    height: 64px;
+    position: absolute;
+    left: 29.42578125px;
+    top: 15px;
+  
+  }
+  
+  .group-5 {
+    width: 228.769775390625px;
+    height: 96px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-6 {
+    width: 1098.095703125px;
+    height: 96px;
+    position: absolute;
+    left: 0px;
+    top: 82px;
+  
+  }
+  
+  .group-7 {
+    width: 1098.095703125px;
+    height: 178px;
+    position: absolute;
+    left: 110px;
+    top: 208px;
+  
+  }
+  
+  .center_stroke-1 {
+    position: absolute;
+    inset: 0px 0px 0px 0px;
+    border-width: 0px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 1);
+    pointer-events: none;
+    box-sizing: border-box;
+  }
+  
+  .rectangle-6 {
+    width: 162px;
+    height: 6px;
+    position: absolute;
+    left: 144px;
+    top: 379px;
+    overflow: visible;
+  
+    background-image: url("data:image/png;base64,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");
+    opacity: 0;
+  }
+  
+  .vector-22 {
+    width: 288px;
+    height: 64px;
+    background-image: url(./image/Rectangle_8_257.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .rectangle-7 {
+    width: 135px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    border-radius: 24px 24px 24px 24px;
+  
+    background-color: rgba(196, 196, 196, 1);
+    background-image: url("data:image/png;base64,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");
+  }
+  
+  .text-2 {
+    font-size: 24px;
+    font-family: HarmonyHeiTi;
+    font-weight: 500;
+    text-align: center;
+    color: rgba(0, 0, 0, 0);
+    background-clip: text;
+    width: 48px;
+    height: 32px;
+    position: absolute;
+    left: 42px;
+    top: 9px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-8 {
+    width: 135px;
+    height: 48px;
+    position: absolute;
+    left: 8px;
+    top: 8px;
+  
+  }
+  
+  .rectangle-8 {
+    width: 135px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    border-radius: 24px 24px 24px 24px;
+  
+    background-color: rgba(196, 196, 196, 1);
+    background-image: url("data:image/png;base64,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");
+    opacity: 0;
+  }
+  
+  .text-3 {
+    font-size: 24px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+    width: 80px;
+    height: 32px;
+    position: absolute;
+    left: 28px;
+    top: 6px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-9 {
+    width: 135px;
+    height: 48px;
+    position: absolute;
+    left: 144px;
+    top: 8px;
+  
+  }
+  
+  .group-10 {
+    width: 288px;
+    height: 64px;
+    position: absolute;
+    left: 816px;
+    top: 493px;
+  
+  }
+  
+  .vector-23 {
+    width: 1680px;
+    height: 465px;
+    background-image: url(./image/Rectangle_8_265.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .center_stroke-2 {
+    position: absolute;
+    inset: 0px 0px 0px 0px;
+    border-width: 0px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 1);
+    pointer-events: none;
+    box-sizing: border-box;
+  }
+  
+  .rectangle-9 {
+    width: 140px;
+    height: 4px;
+    position: absolute;
+    left: 74px;
+    top: 72px;
+    overflow: visible;
+    border-radius: 3px 3px 3px 3px;
+  
+    background-image: linear-gradient(90deg, rgba(199, 0, 11, 1) 0%, rgba(199, 0, 11, 1) 100%);
+  }
+  
+  .text-4 {
+    font-size: 36px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+    width: 288px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-11 {
+    width: 288px;
+    height: 76px;
+    position: absolute;
+    left: 696px;
+    top: 40px;
+  
+  }
+  
+  .rectangle-10 {
+    width: 1491px;
+    height: 190px;
+    position: absolute;
+    left: 80px;
+    top: 272px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/d63028b8bac4fa4548ae19545790e1b56074b5fc.png);
+  }
+  
+  .vector-24 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_272.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: -1.2558819497626253e-15px;
+  
+  }
+  
+  .vector-25 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_273.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 40px;
+  
+  }
+  
+  .vector-26 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_274.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 81px;
+  
+  }
+  
+  .vector-27 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_275.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 121px;
+  
+  }
+  
+  .vector-28 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_276.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 161px;
+  
+  }
+  
+  .group-12 {
+    width: 17px;
+    height: 178px;
+    position: absolute;
+    left: 0px;
+    top: 12px;
+  
+  }
+  
+  .span-1 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-2 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-3 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-4 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-5 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-6 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-7 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-8 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-9 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-10 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-5 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 1400px;
+    height: 200px;
+    position: absolute;
+    left: 35px;
+    top: 0px;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-13 {
+    width: 1435px;
+    height: 200px;
+    position: absolute;
+    left: 52px;
+    top: 150px;
+  
+  }
+  
+  .group-14 {
+    width: 1680px;
+    height: 465px;
+    position: absolute;
+    left: 120px;
+    top: 845px;
+  
+  }
+  
+  .center_stroke-3 {
+    position: absolute;
+    inset: 0px 0px 0px 0px;
+    border-width: 0px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 1);
+    pointer-events: none;
+    box-sizing: border-box;
+  }
+  
+  .rectangle-11 {
+    width: 140px;
+    height: 4px;
+    position: absolute;
+    left: 56px;
+    top: 72px;
+    overflow: visible;
+    border-radius: 3px 3px 3px 3px;
+  
+    background-image: linear-gradient(90deg, rgba(199, 0, 11, 1) 0%, rgba(199, 0, 11, 1) 100%);
+  }
+  
+  .text-6 {
+    font-size: 36px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+    width: 252px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-15 {
+    width: 252px;
+    height: 76px;
+    position: absolute;
+    left: 834px;
+    top: 2402px;
+  
+  }
+  
+  .center_stroke-4 {
+    position: absolute;
+    inset: 0px 0px 0px 0px;
+    border-width: 0px;
+    border-style: solid;
+    border-color: rgba(0, 0, 0, 1);
+    pointer-events: none;
+    box-sizing: border-box;
+  }
+  
+  .rectangle-12 {
+    width: 140px;
+    height: 4px;
+    position: absolute;
+    left: 236px;
+    top: 72px;
+    overflow: visible;
+    border-radius: 3px 3px 3px 3px;
+  
+    background-image: linear-gradient(90deg, rgba(199, 0, 11, 1) 0%, rgba(199, 0, 11, 1) 100%);
+  }
+  
+  .text-7 {
+    font-size: 36px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(0, 0, 0, 1);
+    width: 612px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-16 {
+    width: 612px;
+    height: 76px;
+    position: absolute;
+    left: 535px;
+    top: 0px;
+  
+  }
+  
+  .vector-29 {
+    width: 830px;
+    height: 832px;
+    background-image: url(./image/Rectangle_8_286.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .span-11 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-12 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-13 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-14 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-15 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-8 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 680px;
+    height: 160px;
+    position: absolute;
+    left: 35px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .text-9 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 153px;
+    height: 40px;
+    position: absolute;
+    left: 35px;
+    top: 160px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .span-16 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-17 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-18 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-19 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-20 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-21 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-22 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-23 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-10 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 680px;
+    height: 160px;
+    position: absolute;
+    left: 35px;
+    top: 400px;
+    height: auto;
+  }
+  
+  .span-24 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-25 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-26 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-27 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-28 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-29 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-30 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-11 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 695px;
+    height: 200px;
+    position: absolute;
+    left: 27px;
+    top: 200px;
+    height: auto;
+  }
+  
+  .vector-30 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_293.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: -1.2558819497626253e-15px;
+  
+  }
+  
+  .vector-31 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_294.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 80px;
+  
+  }
+  
+  .vector-32 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_295.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 121px;
+  
+  }
+  
+  .group-17 {
+    width: 17px;
+    height: 138px;
+    position: absolute;
+    left: 0px;
+    top: 12px;
+  
+  }
+  
+  .group-18 {
+    width: 722px;
+    height: 560px;
+    position: absolute;
+    left: 53px;
+    top: 227px;
+  
+  }
+  
+  .rectangle-13 {
+    width: 128px;
+    height: 16px;
+    position: absolute;
+    left: 44px;
+    top: 27px;
+    border-radius: 8px 8px 8px 8px;
+  
+    background-image: linear-gradient(90deg, rgba(157, 68, 255, 0.20000000298023224) 0%, rgba(157, 68, 255, 0.20000000298023224) 100%);
+  }
+  
+  .text-12 {
+    font-size: 32px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    text-align: center;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 128px;
+    height: 40px;
+    position: absolute;
+    left: 44px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-13 {
+    font-size: 24px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    text-align: center;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 216px;
+    height: 40px;
+    position: absolute;
+    left: 0px;
+    top: 51px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-19 {
+    width: 216px;
+    height: 91px;
+    position: absolute;
+    left: 307px;
+    top: 51px;
+  
+  }
+  
+  .vector-33 {
+    width: 711px;
+    height: 0px;
+    background-image: url(./image/Vector_8_300.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 57px;
+    top: 174px;
+  
+  }
+  
+  .group-20 {
+    width: 830px;
+    height: 832px;
+    position: absolute;
+    left: 0px;
+    top: 108px;
+  
+  }
+  
+  .vector-34 {
+    width: 830px;
+    height: 832px;
+    background-image: url(./image/Rectangle_8_302.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .rectangle-14 {
+    width: 128px;
+    height: 16px;
+    position: absolute;
+    left: 68px;
+    top: 27px;
+    border-radius: 8px 8px 8px 8px;
+  
+    background-image: linear-gradient(90deg, rgba(157, 68, 255, 0.20000000298023224) 0%, rgba(157, 68, 255, 0.20000000298023224) 100%);
+  }
+  
+  .text-14 {
+    font-size: 32px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    text-align: center;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 128px;
+    height: 40px;
+    position: absolute;
+    left: 68px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-15 {
+    font-size: 24px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    text-align: center;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 264px;
+    height: 40px;
+    position: absolute;
+    left: 0px;
+    top: 51px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-21 {
+    width: 264px;
+    height: 91px;
+    position: absolute;
+    left: 283px;
+    top: 51px;
+  
+  }
+  
+  .vector-35 {
+    width: 711px;
+    height: 0px;
+    background-image: url(./image/Vector_8_307.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 51px;
+    top: 174px;
+  
+  }
+  
+  .rectangle-15 {
+    width: 588px;
+    height: 186px;
+    position: absolute;
+    left: 240px;
+    top: 643px;
+    border-radius: 0px 0px 32px 0px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/5af106cc513bffbbe4b71e2c1dc5994ece16c8dd.png);
+    opacity: 0.8500000238418579;
+  }
+  
+  .vector-36 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_311.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: -1.2558819497626253e-15px;
+  
+  }
+  
+  .vector-37 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_312.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 80px;
+  
+  }
+  
+  .vector-38 {
+    width: 17px;
+    height: 17px;
+    background-image: url(./image/Regular_polygon_8_313.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -5.204748896376251e-16px;
+    top: 121px;
+  
+  }
+  
+  .group-22 {
+    width: 17px;
+    height: 138px;
+    position: absolute;
+    left: 0px;
+    top: 12px;
+  
+  }
+  
+  .text-16 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 173px;
+    height: 40px;
+    position: absolute;
+    left: 34px;
+    top: 160px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .span-31 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-32 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-33 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-34 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-17 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 680px;
+    height: 160px;
+    position: absolute;
+    left: 35px;
+    top: 364px;
+    height: auto;
+  }
+  
+  .text-18 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    width: 679px;
+    height: 160px;
+    position: absolute;
+    left: 36px;
+    top: 200px;
+    height: auto;
+  }
+  
+  .span-35 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-36 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-37 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-38 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-39 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 700;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-19 {
+    font-size: 20px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    line-height: 40px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 680px;
+    height: 160px;
+    position: absolute;
+    left: 35px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .group-23 {
+    width: 715px;
+    height: 524px;
+    position: absolute;
+    left: 51px;
+    top: 227px;
+  
+  }
+  
+  .group-24 {
+    width: 830px;
+    height: 832px;
+    position: absolute;
+    left: 850px;
+    top: 108px;
+  
+  }
+  
+  .group-25 {
+    width: 1680px;
+    height: 940px;
+    position: absolute;
+    left: 119px;
+    top: 1366px;
+  
+  }
+  
+  .vector-39 {
+    width: 1680px;
+    height: 200px;
+    background-image: url(./image/Rectangle_8_319.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .rectangle-16 {
+    width: 878px;
+    height: 200px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    border-radius: 32px 0px 0px 32px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/6d4df47d356a7717d3faabfece71af6570849114.png);
+    opacity: 0.800000011920929;
+  }
+  
+  .text-20 {
+    font-size: 28px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    line-height: 56px;
+    color: rgba(255, 255, 255, 1);
+    width: 1064px;
+    height: 112px;
+    position: absolute;
+    left: 308px;
+    top: 41px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+    text-shadow: 0px 2px 0px rgba(0, 0, 0, 0.000980392156862745);
+  }
+  
+  .group-26 {
+    width: 1680px;
+    height: 200px;
+    position: absolute;
+    left: 120px;
+    top: 605px;
+  
+  }
+  
+  .rectangle-17 {
+    width: 1920px;
+    height: 934.4000244140625px;
+    position: absolute;
+    left: 0px;
+    top: 2826px;
+  
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-image: url(./image/5a82057f9ebcd0ea8f3b153a4c8d3b97f3dc68cd.png);
+    opacity: 0;
+  }
+  
+  .span-40 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-41 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-21 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .span-42 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-43 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-22 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 407px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .span-44 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-45 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-23 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 814px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .span-46 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-47 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-24 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 1221px;
+    top: 0px;
+    height: auto;
+  }
+  
+  .span-48 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-49 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-25 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 410px;
+    top: 88px;
+    height: auto;
+  }
+  
+  .span-50 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-51 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-26 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 811px;
+    top: 88px;
+    height: auto;
+  }
+  
+  .span-52 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-53 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-27 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 1221px;
+    top: 88px;
+    height: auto;
+  }
+  
+  .span-54 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-55 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-28 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 410px;
+    top: 176px;
+    height: auto;
+  }
+  
+  .span-56 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-57 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-29 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 811px;
+    top: 176px;
+    height: auto;
+  }
+  
+  .span-58 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-59 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-30 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 0px;
+    top: 176px;
+    height: auto;
+  }
+  
+  .span-60 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .span-61 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    position: relative;
+    flex-shrink: 0;
+  
+  }
+  
+  .text-31 {
+    font-size: 18px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    line-height: 28px;
+    color: rgba(0, 0, 0, 1);
+    white-space: nowrap;
+    width: 410px;
+    height: 56px;
+    position: absolute;
+    left: 0px;
+    top: 88px;
+    height: auto;
+  }
+  
+  .group-27 {
+    width: 1631px;
+    height: 232px;
+    position: absolute;
+    left: 42px;
+    top: 109px;
+  
+  }
+  
+  .text-32 {
+    font-size: 36px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    color: rgba(0, 0, 0, 1);
+    width: 108px;
+    height: 48px;
+    position: absolute;
+    left: 43px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .vector-40 {
+    width: 27px;
+    height: 27px;
+    background-image: url(./image/Regular_polygon_8_364.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: -8.266365894244634e-16px;
+    top: 11.999999999999998px;
+  
+  }
+  
+  .group-28 {
+    width: 151px;
+    height: 48px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-29 {
+    width: 1673px;
+    height: 341px;
+    position: absolute;
+    left: 104px;
+    top: 2931px;
+  
+  }
+  
+  .vector-41 {
+    width: 1371.635009765625px;
+    height: 100px;
+    background-image: url(./image/Vector_8_329.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-30 {
+    width: 1371.635009765625px;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-31 {
+    width: 1371.635009765625px;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-32 {
+    width: 1371.635009765625px;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-33 {
+    width: 1371.635009765625px;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-34 {
+    width: 1371.635009765625px;
+    height: 100px;
+    position: absolute;
+    left: 0px;
+    top: 78px;
+  
+  }
+  
+  .text-33 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 157px;
+    height: 58px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-34 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 170px;
+    height: 58px;
+    position: absolute;
+    left: 359.5px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-35 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 170px;
+    height: 58px;
+    position: absolute;
+    left: 731.5px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-36 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 170px;
+    height: 58px;
+    position: absolute;
+    left: 1103.5px;
+    top: 0px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-37 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 170px;
+    height: 58px;
+    position: absolute;
+    left: 154.5px;
+    top: 201px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-38 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 198px;
+    height: 58px;
+    position: absolute;
+    left: 549px;
+    top: 201px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .text-39 {
+    font-size: 22px;
+    font-family: HarmonyHeiTi;
+    font-weight: 600;
+    text-align: center;
+    color: rgba(51, 51, 51, 1);
+    width: 109px;
+    height: 58px;
+    position: absolute;
+    left: 974px;
+    top: 201px;
+    white-space: pre;
+    width: auto;
+    height: auto;
+    flex-grow: 0;
+  }
+  
+  .group-35 {
+    width: 1273.5px;
+    height: 259px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-36 {
+    width: 1273.5px;
+    height: 259px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-37 {
+    width: 1273.5px;
+    height: 259px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-38 {
+    width: 1273.5px;
+    height: 259px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .group-39 {
+    width: 1273.5px;
+    height: 259px;
+    position: absolute;
+    left: 32px;
+    top: 0px;
+  
+  }
+  
+  .group-40 {
+    width: 1371.635009765625px;
+    height: 259px;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .vector-42 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_343.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  .vector-43 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_344.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 373px;
+    top: 0px;
+  
+  }
+  
+  .vector-44 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_345.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 741px;
+    top: 0px;
+  
+  }
+  
+  .vector-45 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_346.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 1118px;
+    top: 0px;
+  
+  }
+  
+  .vector-46 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_347.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 954px;
+    top: 94px;
+  
+  }
+  
+  .vector-47 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_348.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 575px;
+    top: 94px;
+  
+  }
+  
+  .vector-48 {
+    width: 23px;
+    height: 23px;
+    background-image: url(./image/Ellipse_8_349.png);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    position: absolute;
+    left: 168px;
+    top: 94px;
+  
+  }
+  
+  .group-41 {
+    width: 1141px;
+    height: 117px;
+    position: absolute;
+    left: 94px;
+    top: 68px;
+  
+  }
+  
+  .group-42 {
+    width: 1371.635009765625px;
+    height: 259px;
+    position: absolute;
+    left: 269px;
+    top: 2528px;
+  
+  }
+  
+  .frame-1 {
+    width: 1920px;
+    height: 3468px;
+    overflow: hidden;
+    position: relative;
+    flex-shrink: 0;
+  
+    background-color: rgba(243, 246, 253, 1);
+  }
+  
+  .canvas-1 {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    left: 0px;
+    top: 0px;
+  
+  }
+  
+  body > * {
+      width: 100%;
+      height: 100%;
+  }
+  
+  .canvas-1 > * {
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+  }
+  
+  .canvas-2 {
+      display: none;
+  }
+    </style>
+</head>
+<body>
+<div>
+<div id="0_1" class="canvas-1">
+<div id="8_220" class="frame-1">
+<div id="8_221" class="rectangle-1"></div>
+<div id="8_222" class="rectangle-2"></div>
+<div id="8_223" class="rectangle-3"></div>
+<div id="8_224" class="rectangle-4"></div>
+<div id="8_225" class="group-1">
+<span id="8_226" class="text-1">Placeholder Text 1</span>
+<div id="8_227" class="rectangle-5"></div>
+</div>
+<div id="8_228" class="group-7">
+<div id="8_229" class="group-2">
+<div id="8_230" class="vector-1"></div>
+<div id="8_231" class="vector-2"></div>
+<div id="8_232" class="vector-3"></div>
+<div id="8_233" class="vector-4"></div>
+<div id="8_234" class="vector-5"></div>
+<div id="8_235" class="vector-6"></div>
+<div id="8_236" class="vector-7"></div>
+</div>
+<div id="8_237" class="group-6">
+<div id="8_238" class="group-3">
+<div id="8_239" class="vector-8"></div>
+<div id="8_240" class="vector-9"></div>
+<div id="8_241" class="vector-10"></div>
+<div id="8_242" class="vector-11"></div>
+<div id="8_243" class="vector-12"></div>
+<div id="8_244" class="vector-13"></div>
+<div id="8_245" class="vector-14"></div>
+<div id="8_246" class="vector-15"></div>
+<div id="8_247" class="vector-16"></div>
+<div id="8_248" class="vector-17"></div>
+<div id="8_249" class="vector-18"></div>
+<div id="8_250" class="vector-19"></div>
+</div>
+<div id="8_251" class="group-5">
+<div id="8_252" class="vector-20"></div>
+<div id="8_253" class="group-4">
+<div id="8_254" class="vector-21"></div>
+</div>
+</div>
+</div>
+</div>
+<div id="8_255" class="rectangle-6">
+<div class="center-stroke-8_255 center_stroke-1"></div>
+</div>
+<div id="8_256" class="group-10">
+<div id="8_257" class="vector-22"></div>
+<div id="8_258" class="group-8">
+<div id="8_259" class="rectangle-7"></div>
+<span id="8_260" class="text-2">Placeholder Text 2</span>
+</div>
+<div id="8_261" class="group-9">
+<div id="8_262" class="rectangle-8"></div>
+<span id="8_263" class="text-3">Placeholder Text 3</span>
+</div>
+</div>
+<div id="8_264" class="group-14">
+<div id="8_265" class="vector-23"></div>
+<div id="8_266" class="group-11">
+<div id="8_267" class="rectangle-9">
+<div class="center-stroke-8_267 center_stroke-2"></div>
+</div>
+<span id="8_268" class="text-4">Placeholder Text 4</span>
+</div>
+<div id="8_269" class="rectangle-10"></div>
+<div id="8_270" class="group-13">
+<div id="8_271" class="group-12">
+<div id="8_272" class="vector-24"></div>
+<div id="8_273" class="vector-25"></div>
+<div id="8_274" class="vector-26"></div>
+<div id="8_275" class="vector-27"></div>
+<div id="8_276" class="vector-28"></div>
+</div>
+<span id="8_277" class="text-5">
+<span id="8_277_1" class="span-1">Placeholder Text 5</span>
+<span id="8_277_2" class="span-2">Placeholder Text 6<br></span>
+<span id="8_277_3" class="span-3">Placeholder Text 7</span>
+<span id="8_277_4" class="span-4">Placeholder Text 8<br></span>
+<span id="8_277_5" class="span-5">Placeholder Text 9</span>
+<span id="8_277_6" class="span-6">Placeholder Text 10<br></span>
+<span id="8_277_7" class="span-7">Placeholder Text 11</span>
+<span id="8_277_8" class="span-8">Placeholder Text 12<br></span>
+<span id="8_277_9" class="span-9">Placeholder Text 13</span>
+<span id="8_277_10" class="span-10">Placeholder Text 14</span>
+</span>
+</div>
+</div>
+<div id="8_278" class="group-15">
+<div id="8_279" class="rectangle-11">
+<div class="center-stroke-8_279 center_stroke-3"></div>
+</div>
+<span id="8_280" class="text-6">Placeholder Text 15</span>
+</div>
+<div id="8_281" class="group-25">
+<div id="8_282" class="group-16">
+<div id="8_283" class="rectangle-12">
+<div class="center-stroke-8_283 center_stroke-4"></div>
+</div>
+<span id="8_284" class="text-7">Placeholder Text 16</span>
+</div>
+<div id="8_285" class="group-20">
+<div id="8_286" class="vector-29"></div>
+<div id="8_287" class="group-18">
+<span id="8_288" class="text-8">
+<span id="8_288_1" class="span-11">Placeholder Text 17</span>
+<span id="8_288_2" class="span-12">Placeholder Text 18<br></span>
+<span id="8_288_3" class="span-13">Placeholder Text 19</span>
+<span id="8_288_4" class="span-14">Placeholder Text 20<br></span>
+<span id="8_288_5" class="span-15">Placeholder Text 21</span>
+</span>
+<span id="8_289" class="text-9">Placeholder Text 22</span>
+<span id="8_290" class="text-10">
+<span id="8_290_1" class="span-16">Placeholder Text 23</span>
+<span id="8_290_2" class="span-17">Placeholder Text 24</span>
+<span id="8_290_3" class="span-18">Placeholder Text 25</span>
+<span id="8_290_4" class="span-19"><br></span>
+<span id="8_290_5" class="span-20">Placeholder Text 26</span>
+<span id="8_290_6" class="span-21">Placeholder Text 27</span>
+<span id="8_290_7" class="span-22">Placeholder Text 28</span>
+<span id="8_290_8" class="span-23">Placeholder Text 29</span>
+</span>
+<span id="8_291" class="text-11">
+<span id="8_291_1" class="span-24">Placeholder Text 30</span>
+<span id="8_291_2" class="span-25">Placeholder Text 31</span>
+<span id="8_291_3" class="span-26">Placeholder Text 32<br>Placeholder Text 33</span>
+<span id="8_291_4" class="span-27">Placeholder Text 34</span>
+<span id="8_291_5" class="span-28">Placeholder Text 35<br>Placeholder Text 36</span>
+<span id="8_291_6" class="span-29">Placeholder Text 37</span>
+<span id="8_291_7" class="span-30">Placeholder Text 38</span>
+</span>
+<div id="8_292" class="group-17">
+<div id="8_293" class="vector-30"></div>
+<div id="8_294" class="vector-31"></div>
+<div id="8_295" class="vector-32"></div>
+</div>
+</div>
+<div id="8_296" class="group-19">
+<div id="8_297" class="rectangle-13"></div>
+<span id="8_298" class="text-12">Placeholder Text 39</span>
+<span id="8_299" class="text-13">Placeholder Text 40</span>
+</div>
+<div id="8_300" class="vector-33"></div>
+</div>
+<div id="8_301" class="group-24">
+<div id="8_302" class="vector-34"></div>
+<div id="8_303" class="group-21">
+<div id="8_304" class="rectangle-14"></div>
+<span id="8_305" class="text-14">Placeholder Text 41</span>
+<span id="8_306" class="text-15">Placeholder Text 42</span>
+</div>
+<div id="8_307" class="vector-35"></div>
+<div id="8_308" class="rectangle-15"></div>
+<div id="8_309" class="group-23">
+<div id="8_310" class="group-22">
+<div id="8_311" class="vector-36"></div>
+<div id="8_312" class="vector-37"></div>
+<div id="8_313" class="vector-38"></div>
+</div>
+<span id="8_314" class="text-16">Placeholder Text 43</span>
+<span id="8_315" class="text-17">
+<span id="8_315_1" class="span-31">Placeholder Text 44</span>
+<span id="8_315_2" class="span-32">Placeholder Text 45<br></span>
+<span id="8_315_3" class="span-33">Placeholder Text 46</span>
+<span id="8_315_4" class="span-34">Placeholder Text 47</span>
+</span>
+<span id="8_316" class="text-18">Placeholder Text 48</span>
+<span id="8_317" class="text-19">
+<span id="8_317_1" class="span-35">Placeholder Text 49</span>
+<span id="8_317_2" class="span-36">Placeholder Text 50<br></span>
+<span id="8_317_3" class="span-37">Placeholder Text 51</span>
+<span id="8_317_4" class="span-38">Placeholder Text 52<br></span>
+<span id="8_317_5" class="span-39">Placeholder Text 53</span>
+</span>
+</div>
+</div>
+</div>
+<div id="8_318" class="group-26">
+<div id="8_319" class="vector-39"></div>
+<div id="8_320" class="rectangle-16"></div>
+<span id="8_321" class="text-20">Placeholder Text 54</span>
+</div>
+<div id="8_370" class="rectangle-17"></div>
+<div id="8_366" class="group-29">
+<div id="8_350" class="group-27">
+<span id="8_351" class="text-21">
+<span id="8_351_1" class="span-40">Placeholder Text 55<br></span>
+<span id="8_351_2" class="span-41">Placeholder Text 56</span>
+</span>
+<span id="8_352" class="text-22">
+<span id="8_352_1" class="span-42">Placeholder Text 57<br></span>
+<span id="8_352_2" class="span-43">Placeholder Text 58</span>
+</span>
+<span id="8_353" class="text-23">
+<span id="8_353_1" class="span-44">Placeholder Text 59<br></span>
+<span id="8_353_2" class="span-45">Placeholder Text 60</span>
+</span>
+<span id="8_354" class="text-24">
+<span id="8_354_1" class="span-46">Placeholder Text 61<br></span>
+<span id="8_354_2" class="span-47">Placeholder Text 62</span>
+</span>
+<span id="8_355" class="text-25">
+<span id="8_355_1" class="span-48">Placeholder Text 63<br></span>
+<span id="8_355_2" class="span-49">Placeholder Text 64</span>
+</span>
+<span id="8_356" class="text-26">
+<span id="8_356_1" class="span-50">Placeholder Text 65<br></span>
+<span id="8_356_2" class="span-51">Placeholder Text 66</span>
+</span>
+<span id="8_357" class="text-27">
+<span id="8_357_1" class="span-52">Placeholder Text 67<br></span>
+<span id="8_357_2" class="span-53">Placeholder Text 68</span>
+</span>
+<span id="8_358" class="text-28">
+<span id="8_358_1" class="span-54">Placeholder Text 69<br></span>
+<span id="8_358_2" class="span-55">Placeholder Text 70</span>
+</span>
+<span id="8_359" class="text-29">
+<span id="8_359_1" class="span-56">Placeholder Text 71<br></span>
+<span id="8_359_2" class="span-57">Placeholder Text 72</span>
+</span>
+<span id="8_360" class="text-30">
+<span id="8_360_1" class="span-58">Placeholder Text 73<br></span>
+<span id="8_360_2" class="span-59">Placeholder Text 74</span>
+</span>
+<span id="8_361" class="text-31">
+<span id="8_361_1" class="span-60">Placeholder Text 75<br></span>
+<span id="8_361_2" class="span-61">Placeholder Text 76</span>
+</span>
+</div>
+<div id="8_362" class="group-28">
+<span id="8_363" class="text-32">Placeholder Text 77</span>
+<div id="8_364" class="vector-40"></div>
+</div>
+</div>
+<div id="8_322" class="group-42">
+<div id="8_323" class="group-40">
+<div id="8_324" class="group-34">
+<div id="8_325" class="group-33">
+<div id="8_326" class="group-32">
+<div id="8_327" class="group-31">
+<div id="8_328" class="group-30">
+<div id="8_329" class="vector-41"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="8_330" class="group-39">
+<div id="8_331" class="group-38">
+<div id="8_332" class="group-37">
+<div id="8_333" class="group-36">
+<div id="8_334" class="group-35">
+<span id="8_335" class="text-33">Placeholder Text 78</span>
+<span id="8_336" class="text-34">Placeholder Text 79</span>
+<span id="8_337" class="text-35">Placeholder Text 80</span>
+<span id="8_338" class="text-36">Placeholder Text 81</span>
+<span id="8_339" class="text-37">Placeholder Text 82</span>
+<span id="8_340" class="text-38">Placeholder Text 83</span>
+<span id="8_341" class="text-39">Placeholder Text 84</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div id="8_342" class="group-41">
+<div id="8_343" class="vector-42"></div>
+<div id="8_344" class="vector-43"></div>
+<div id="8_345" class="vector-44"></div>
+<div id="8_346" class="vector-45"></div>
+<div id="8_347" class="vector-46"></div>
+<div id="8_348" class="vector-47"></div>
+<div id="8_349" class="vector-48"></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+</script>
+</body>
+</html>
